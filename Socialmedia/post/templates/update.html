@@ -1,0 +1,18 @@
+<h1>Update member</h1>
+
+<form action="{% url 'updaterecord' post.id %}" method="post">
+{% csrf_token %}
+Name:<br>
+<input name="name" value="{{ post.name }}">
+<br><br>
+Scientific Name:<br>
+<input name="scientificname" value="{{ post.scientificname }}">
+<br><br>
+Price:<br>
+<input name="price" value="{{ post.price }}">
+<br><br>
+Description:<br>
+<input name="description" value="{{ post.description }}">
+<br><br>
+<input type="submit" value="Submit">
+</form>
